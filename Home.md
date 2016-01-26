@@ -7,7 +7,7 @@
  **What is the cAspect_i project?**
  
 The project is based around the ability to set values to Properties of VB Form Control Object through Text, or a String. And being able to do this simply, without a lot of commands and work from the actual user. All the work to be done by the cAspect_i files.
-Now, of course, you will need some know-how to be able to use, and execute correctly, the commands and have them do what you intended them to. And to help with that, please check the Wiki Page before using to save you the hassle.
+Now, of course, you will need some know-how to be able to use, and execute correctly, the commands and have them do what you intended them to. And to help with that, please check the References Page before using to save you the hassle.
 
 
  **>/**
